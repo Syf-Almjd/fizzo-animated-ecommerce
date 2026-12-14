@@ -2,15 +2,6 @@
 
 An animated e-commerce demo storefront for a fictional sparkling-drinks brand, built with Next.js, Supabase and GSAP ScrollTrigger.
 
-![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20Auth-3ECF8E?logo=supabase&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-88CE02?logo=greensock&logoColor=black)
-![License](https://img.shields.io/github/license/Syf-Almjd/fizzo-animated-ecommerce)
-![Last commit](https://img.shields.io/github/last-commit/Syf-Almjd/fizzo-animated-ecommerce)
-
 ## What it does
 
 A full storefront flow (browse, cart, checkout, accounts, admin) wrapped in a motion-heavy UI. The landing page features a GSAP ScrollTrigger "ticker-tape" sentence (`src/components/Ticker.tsx`). The product catalog is demo data (drinks, bottles, snacks, gift sets); there is no real brand or inventory behind it.
@@ -119,12 +110,11 @@ Other scripts: `npm run build`, `npm start`, `npm run lint`. To regenerate the s
 
 MIT, see [LICENSE](LICENSE).
 
-## More projects
+## Other things I've built
 
-- [Ravel](https://github.com/Syf-Almjd/Ravel): zero-trust security gateway for LLM agents
-- [agentic-clean-coded](https://github.com/Syf-Almjd/agentic-clean-coded): template where people and AI agents ship together
-- [flutter_clean_coded](https://github.com/Syf-Almjd/flutter_clean_coded): feature-first Clean Architecture starter
-- [dart_secure](https://github.com/Syf-Almjd/dart_secure): Flutter security toolkit on pub.dev
+- [Ravel](https://github.com/Syf-Almjd/Ravel), checks LLM prompts and answers
+- [fde-agent-kit](https://github.com/Syf-Almjd/fde-agent-kit), evals and failure rehearsal for agents
+- [webhook-relay](https://github.com/Syf-Almjd/webhook-relay), SSRF-safe webhook delivery, Spring Boot
 
 ## Author
 
